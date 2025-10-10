@@ -3,8 +3,10 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>RDPC — Rekayasa Dumper Pratama Construction</title>
-    <meta name="description" content="RDPC (Rekayasa Dumper Pratama Construction) — Kontraktor konstruksi terpercaya untuk infrastruktur, bangunan industri, komersial, dan perumahan.">
+    <title>RDPC — Perusahaan Konstruksi Profesional</title>
+    <meta name="description" content="RDPC — Kontraktor konstruksi profesional untuk infrastruktur, gedung industri, komersial, dan perumahan. Tepat waktu, aman, dan berkualitas.">
+    <meta name="theme-color" content="#56823C" />
+    <link rel="icon" href="./assets/logo.svg" type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
@@ -18,9 +20,10 @@
           <span>RDPC</span>
         </a>
         <nav class="nav-links" id="navLinks">
+          <a href="#tentang">Tentang</a>
           <a href="#layanan">Layanan</a>
           <a href="#proyek">Proyek</a>
-          <a href="#tentang">Tentang</a>
+          <a href="#galeri">Galeri</a>
           <a href="#kontak" class="btn btn-primary">Hubungi Kami</a>
         </nav>
         <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
@@ -46,21 +49,44 @@
             </div>
           </div>
           <div class="hero-media">
-            <div class="card highlight">
-              <h3>Keunggulan RDPC</h3>
-              <ul>
-                <li>Manajemen proyek profesional</li>
-                <li>Material berkualitas</li>
-                <li>Tim bersertifikat</li>
-                <li>Standar K3 ketat</li>
-              </ul>
+            <div class="slider" id="heroSlider" aria-roledescription="carousel" aria-label="Slider proyek">
+              <div class="slides">
+                <div class="slide is-active">
+                  <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?q=80&w=1600&auto=format&fit=crop" alt="Pekerja konstruksi memeriksa struktur baja"/>
+                </div>
+                <div class="slide">
+                  <img src="https://images.unsplash.com/photo-1523419409543-a7d7267b96d7?q=80&w=1600&auto=format&fit=crop" alt="Proyek pembangunan jembatan di sore hari"/>
+                </div>
+                <div class="slide">
+                  <img src="https://images.unsplash.com/photo-1530648672449-81f6c723e2f1?q=80&w=1600&auto=format&fit=crop" alt="Gedung perkantoran modern dengan kaca"/>
+                </div>
+                <div class="slide">
+                  <img src="https://images.unsplash.com/photo-1523292562811-8fa7962a78c8?q=80&w=1600&auto=format&fit=crop" alt="Detail bekisting pada proyek konstruksi"/>
+                </div>
+              </div>
+              <button class="slider-btn prev" aria-label="Sebelumnya">‹</button>
+              <button class="slider-btn next" aria-label="Berikutnya">›</button>
+              <div class="slider-dots" role="tablist" aria-label="Navigasi slide"></div>
             </div>
-            <div class="photo-grid">
-              <div class="photo a" aria-hidden="true"></div>
-              <div class="photo b" aria-hidden="true"></div>
-              <div class="photo c" aria-hidden="true"></div>
-              <div class="photo d" aria-hidden="true"></div>
-            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="tentang" class="section">
+        <div class="container about">
+          <div class="about-copy">
+            <h2>Tentang RDPC</h2>
+            <p>RDPC adalah perusahaan konstruksi yang berfokus pada hasil berkualitas dan hubungan jangka panjang. Kami memadukan perencanaan matang, eksekusi disiplin, dan komunikasi transparan di setiap proyek.</p>
+            <ul class="bullets">
+              <li>Berizin lengkap dan bersertifikasi</li>
+              <li>Rantai pasok terpercaya</li>
+              <li>Teknologi dan metodologi terkini</li>
+            </ul>
+          </div>
+          <div class="about-stats">
+            <div class="kpi"><strong>98%</strong><span>ketepatan waktu</span></div>
+            <div class="kpi"><strong>50+</strong><span>mitra vendor</span></div>
+            <div class="kpi"><strong>24/7</strong><span>dukungan proyek</span></div>
           </div>
         </div>
       </section>
@@ -123,24 +149,36 @@
         </div>
       </section>
 
-      <section id="tentang" class="section">
-        <div class="container about">
-          <div class="about-copy">
-            <h2>Tentang RDPC</h2>
-            <p>RDPC adalah perusahaan konstruksi yang berfokus pada hasil berkualitas dan hubungan jangka panjang. Kami memadukan perencanaan matang, eksekusi disiplin, dan komunikasi transparan di setiap proyek.</p>
-            <ul class="bullets">
-              <li>Berizin lengkap dan bersertifikasi</li>
-              <li>Rantai pasok terpercaya</li>
-              <li>Teknologi dan metodologi terkini</li>
-            </ul>
-          </div>
-          <div class="about-stats">
-            <div class="kpi"><strong>98%</strong><span>ketepatan waktu</span></div>
-            <div class="kpi"><strong>50+</strong><span>mitra vendor</span></div>
-            <div class="kpi"><strong>24/7</strong><span>dukungan proyek</span></div>
+      <section id="galeri" class="section">
+        <div class="container">
+          <header class="section-header">
+            <h2>Galeri Proyek</h2>
+            <p>Cuplikan dokumentasi dari berbagai lokasi pekerjaan.</p>
+          </header>
+          <div class="gallery-grid">
+            <a href="#" class="gallery-item" data-full="https://images.unsplash.com/photo-1516259762381-22954d7d3ad2?q=80&w=1600&auto=format&fit=crop">
+              <img src="https://images.unsplash.com/photo-1516259762381-22954d7d3ad2?q=80&w=800&auto=format&fit=crop" alt="Tower crane di lokasi proyek" loading="lazy" />
+            </a>
+            <a href="#" class="gallery-item" data-full="https://images.unsplash.com/photo-1459523079413-395fe2b6a9ea?q=80&w=1600&auto=format&fit=crop">
+              <img src="https://images.unsplash.com/photo-1459523079413-395fe2b6a9ea?q=80&w=800&auto=format&fit=crop" alt="Pengecoran beton" loading="lazy" />
+            </a>
+            <a href="#" class="gallery-item" data-full="https://images.unsplash.com/photo-1503387762-592deb58ef4e?q=80&w=1600&auto=format&fit=crop">
+              <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?q=80&w=800&auto=format&fit=crop" alt="Struktur baja menjulang" loading="lazy" />
+            </a>
+            <a href="#" class="gallery-item" data-full="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?q=80&w=1600&auto=format&fit=crop">
+              <img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?q=80&w=800&auto=format&fit=crop" alt="Pekerja di proyek jalan" loading="lazy" />
+            </a>
+            <a href="#" class="gallery-item" data-full="https://images.unsplash.com/photo-1504307750789-9c6f1ad09c49?q=80&w=1600&auto=format&fit=crop">
+              <img src="https://images.unsplash.com/photo-1504307750789-9c6f1ad09c49?q=80&w=800&auto=format&fit=crop" alt="Pondasi bangunan bertingkat" loading="lazy" />
+            </a>
+            <a href="#" class="gallery-item" data-full="https://images.unsplash.com/photo-1451420041100-8969441459c0?q=80&w=1600&auto=format&fit=crop">
+              <img src="https://images.unsplash.com/photo-1451420041100-8969441459c0?q=80&w=800&auto=format&fit=crop" alt="Pemasangan bekisting oleh pekerja" loading="lazy" />
+            </a>
           </div>
         </div>
       </section>
+
+      
 
       <section id="kontak" class="section cta">
         <div class="container cta-grid">
@@ -194,6 +232,13 @@
         </div>
       </div>
     </footer>
+
+    <div id="lightbox" aria-hidden="true">
+      <button class="lb-prev" aria-label="Sebelumnya">‹</button>
+      <img alt="Pratinjau gambar galeri" />
+      <button class="lb-next" aria-label="Berikutnya">›</button>
+      <button class="lb-close" aria-label="Tutup">×</button>
+    </div>
 
     <script src="./main.js" defer></script>
   </body>
